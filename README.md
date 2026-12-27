@@ -1,120 +1,100 @@
-<h1 align="center">
-  Hi there, I'm Mohit Verma 👋
-</h1>
-
-<p align="center">
-  <i>A developer & AI/ML enthusiast from India 🇮🇳</i>
-</p>
-
-<p align="center">
-  <a href="https://mohittt-vermaa.github.io/">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Website-6d28d9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website"/>
-  </a>
-  <a href="https://github.com/mohittt-vermaa?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-@mohittt--vermaa-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/mohit-verma-a05570437">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-    <a href="https://www.instagram.com/moverinn">
-        <img src="https://img.shields.io/badge/Instagram-@moverinn-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://mohittt-vermaa.blogspot.com/">
-    <img src="https://img.shields.io/badge/Blogger-Follow-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger"/>
-  </a>
-  <a href="https://hashnode.com/@mohit-">
-    <img src="https://img.shields.io/badge/Hashnode-Read-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"/>
-  </a>
-</p>
-
----
-
-## 🌐 Live Website
-
 <div align="center">
 
-### 👉 **[mohittt-vermaa.github.io](https://mohittt-vermaa.github.io/)** 👈
+# Hi, I'm Mohit Verma 👋
 
-My personal portfolio — built with vanilla HTML, CSS, JavaScript & Three.js. Fully responsive, dark/light mode, animated 3D background, and a clean premium UI.
+**Student developer building with AI, the web, and open source**
 
-<a href="https://mohittt-vermaa.github.io/">
-  <img alt="Portfolio Preview" width="600" src="https://mohittt-vermaa.github.io/IMG_20260803_093359.png"/>
-</a>
+I learn by building real projects — from browser-based ML tools and
+AI-agent experiments to study resources for CBSE students.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mohittt--vermaa.github.io-6d28d9?style=for-the-badge&logo=vercel&logoColor=white)](https://mohittt-vermaa.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-@mohittt--vermaa-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohittt-vermaa?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-verma-a05570437)
+[![Instagram](https://img.shields.io/badge/Instagram-@moverinn-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/moverinn)
+
+**[Projects](#featured-projects) · [Tech stack](#tech-stack) · [Writing & books](#writing--books) · [Connect](#connect)**
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## About
 
-### 🔥 [MLBox](https://github.com/mohittt-vermaa/MLBox) — All-in-One ML & AI Platform
-A comprehensive ML/AI toolkit that brings together classification, regression, clustering, NLP, computer vision, explainability, and AutoML in one place — all running 100% locally.
-- ✅ 12+ ML algorithms with preprocessing & model tuning
-- 🤖 NLP (sentiment analysis, summarization, NER), Computer Vision (classification, face detection, OCR)
-- 🧠 AutoML for automatic model selection & hyperparameter tuning
-- 📊 EDA, interactive visualizations, and model explainability (SHAP/LIME)
-- 💾 Trained-model export (`.pkl` / `.joblib`)
+- 🎓 Class 10 student in India, studying with the CBSE/NCERT curriculum
+- 🤖 Interested in AI agents, machine learning, automation, and developer tools
+- 🌐 Building for the web with JavaScript, TypeScript, Python, and modern UI ideas
+- 🛠️ I prefer complete, working projects over demos — and I learn by experimenting
+
+## Featured projects
+
+| Project | What it is | Stack / focus |
+| --- | --- | --- |
+| **[MLBox](https://github.com/mohittt-vermaa/mlbox)** · [Live](https://mohittt-vermaa.github.io/mlbox/) | Four ML tools in one static page: tokenizer lens, browser playground, no-GPU recipes, and live LLM prices. No install, API key, or GPU. | JavaScript · Browser ML |
+| **[Crush IG](https://github.com/mohittt-vermaa/crush-ig)** · [Live](https://crushconfess.vercel.app) | Consent-first anonymous confessions with self-claiming, alias-only identities, and anonymous chat after acceptance. | TypeScript · Expo · React |
+| **[AI Spy](https://github.com/mohittt-vermaa/ai-spy)** | A live pixel-office desktop app that visualizes AI coding agents, their roles, and their work states in real time. | TypeScript · Electron · React |
+| **[ORF-5](https://github.com/mohittt-vermaa/osint-recon-framework)** | Async OSINT and reconnaissance framework for checking what is publicly visible about a username, game UID, URL, or email. | Python · asyncio · aiohttp |
+| **[Jarvis-IG](https://github.com/mohittt-vermaa/Jarvis-IG)** | A minimal Instagram DM auto-reply bot designed to run locally on a phone or computer. | Python · Termux |
+| **[Class 10 Maths](https://github.com/mohittt-vermaa/class10-midterm-maths)** | Expected mid-term questions and CBSE board-type stepwise solutions for Chapters 1–6. | CBSE · NCERT · Study notes |
+
+> My portfolio website lives at **[mohittt-vermaa.github.io](https://mohittt-vermaa.github.io/)**.
+> It is a separate project with its own repository and release cycle.
+
+<div align="center">
+  <a href="https://mohittt-vermaa.github.io/">
+    <img alt="Preview of Mohit Verma's portfolio website" width="720" src="https://mohittt-vermaa.github.io/IMG_20260803_093359.png" />
+  </a>
+</div>
+
+## Tech stack
+
+**Languages & web**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+**AI, data & tools**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+Currently exploring deep learning, LLMs, AI agents, and better ways to make
+useful software run on modest hardware.
+
+## Writing & books
+
+- 📝 [Blogger](https://mohittt-vermaa.blogspot.com/)
+- ✍️ [Hashnode](https://hashnode.com/@mohit-)
+- 💻 [dev.to](https://dev.to/mohitttvermaa)
+- 📰 [Medium](https://medium.com/@mkvnational)
+- 📚 [*AI Is the Final Boss of 2077*](https://store.pothi.com/book/mohit-verma-ai-final-boss-2077/)
+- 📚 [*My Journey From Beginner Coding to Building MLBox*](https://store.pothi.com/book/mohit-verma-ai-final-boss-2077-2/)
+
+## GitHub activity
+
+<div align="center">
+  <img height="170" alt="Mohit Verma's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=mohittt-vermaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6d28d9&icon_color=ec4899" />
+  <img height="170" alt="Mohit Verma's most used languages on GitHub" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohittt-vermaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6d28d9" />
+</div>
+
+## Connect
+
+- 🌐 Portfolio: [mohittt-vermaa.github.io](https://mohittt-vermaa.github.io/)
+- 💼 LinkedIn: [Mohit Verma](https://www.linkedin.com/in/mohit-verma-a05570437)
+- 📸 Instagram: [@moverinn](https://www.instagram.com/moverinn)
+- 🎥 YouTube: [Mohit Verma](https://www.youtube.com/channel/UCZul2IDhvrks9CyFtb-8oyg)
+- 👤 About.me: [mohit-verma](https://about.me/mohit-verma)
+- 📧 Email: [mohitkumar190031@gmail.com](mailto:mohitkumar190031@gmail.com)
 
 ---
 
-## 🛠️ Currently Learning & Interested In
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-</p>
-
-- 🤖 **Machine Learning & AI** — Scikit-learn, TensorFlow basics, NLP, Computer Vision
-- 🌐 **Web Development** — HTML, CSS, JavaScript, Three.js for 3D web experiences
-- 🧠 **Currently exploring** — Deep learning, LLMs, and building cool AI-powered tools
-
----
-
-## 📂 Other Projects
-
-| Project | Description |
-|---|---|
-| [**mohittt-vermaa.github.io**](https://github.com/mohittt-vermaa/mohittt-vermaa.github.io) • [Live](https://mohittt-vermaa.github.io/) | My personal portfolio website with 3D animated background & dark mode |
-| [**osint-recon-framework**](https://github.com/mohittt-vermaa/ORF-5) | OSINT & reconnaissance framework (ORF-5) |
-| [**class10-midterm-maths**](https://github.com/mohittt-vermaa/class-10-maths) | Class 10 midterm math study resources |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohittt-vermaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6d28d9&icon_color=ec4899"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohittt-vermaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6d28d9"/>
-</p>
-
----
-
-## 📫 How to Reach Me
-
-- 🌐 **Portfolio:** [mohittt-vermaa.github.io](https://mohittt-vermaa.github.io/)
-- 💼 **LinkedIn:** [mohit-verma-a05570437](https://www.linkedin.com/in/mohit-verma-a05570437)
-- 📸 **Instagram:** [@moverinn](https://www.instagram.com/moverinn)
-- 📝 **Blog:** [mohittt-vermaa.blogspot.com](https://mohittt-vermaa.blogspot.com/)
-- ✍️ **Hashnode:** [@mohit-](https://hashnode.com/@mohit-)
-- 📧 **Email:** mohitkumar190031@gmail.com
-- 🎥 YouTube: https://www.youtube.com/channel/UCZul2IDhvrks9CyFtb-8oyg
-- 👤 About.me: https://about.me/mohit-verma
-- ✍️ dev.to: https://dev.to/mohitttvermaa
-- 📖 Medium: https://medium.com/@mkvnational
-- 📚 Book 1 — AI Is the Final Boss of 2077: https://store.pothi.com/book/mohit-verma-ai-final-boss-2077/
-- 📚 Book 2 — My Journey From Beginner Coding to Building MLBox: https://store.pothi.com/book/mohit-verma-ai-final-boss-2077-2/
-
----
-
-<p align="center">
-  <i>⭐ Thanks for visiting — feel free to star a repo or reach out! ⭐</i>
-</p>
+<div align="center">
+  <i>Thanks for visiting — explore a project, open an issue, or say hello.</i>
+</div>
